@@ -335,11 +335,22 @@ dd {
 
 .muted,
 .timeline-item p,
+.timeline-item ul,
 .project-card p,
 .skill-groups p,
 .credential-list span,
 .contact p {
   color: var(--muted);
+}
+
+.timeline-item ul {
+  margin: 12px 0 0;
+  padding-left: 20px;
+}
+
+.timeline-item li {
+  margin-bottom: 8px;
+  line-height: 1.5;
 }
 
 .project-grid {
