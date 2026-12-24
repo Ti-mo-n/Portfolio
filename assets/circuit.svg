@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 810" preserveAspectRatio="none" fill="none">
+  <defs>
+    <linearGradient id="trace" x2="1" y2="0">
+      <stop stop-color="#2877ff" stop-opacity="0"/>
+      <stop offset=".24" stop-color="#2663bd" stop-opacity=".6"/>
+      <stop offset=".34" stop-color="#418bff" stop-opacity="0"/>
+      <stop offset=".68" stop-color="#418bff" stop-opacity="0"/>
+      <stop offset=".78" stop-color="#2663bd" stop-opacity=".8"/>
+      <stop offset=".96" stop-color="#2877ff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#abdeff"/><stop offset=".19" stop-color="#378bff"/>
+      <stop offset=".34" stop-color="#2573ff" stop-opacity=".37"/><stop offset="1" stop-color="#2670ff" stop-opacity="0"/>
+    </radialGradient>
+    <circle id="node" r="9" fill="url(#glow)"/>
+  </defs>
+  <g stroke="url(#trace)" stroke-width="1">
+    <path d="M0 372h152l94 39h92l70 31h382l81-33h95l119-49h35"/>
+    <path d="M0 407h144l61 27h73l86 38h430l88-40h87l112-47h39"/>
+    <path d="M0 448h103l63 28h106l62 26h475l68-30h47l108-49h88"/>
+    <path d="M0 526h105l65-30h49l91 40h498l112-47h109l91-42"/>
+    <path d="M0 628l104-45h87l60-25h604l54-23h103l108-48"/>
+    <path d="M0 677l161-69h73l56-26h396l125 54h131l120 49h58"/>
+    <path d="M0 703l174-74h69l96-38h391l104 44h68l158 68h60"/>
+    <path d="M0 731h92l94-39h59l114-50h361l53 24h82l113 48h152"/>
+    <path d="M0 789l162-69h122l149-68h277l148 64h71l102 43h89"/>
+    <path d="M0 350h177l89 37h57l120 51h256l112-51h87l85-37h137" opacity=".45"/>
+  </g>
+  <use href="#node" x="152" y="372"/><use href="#node" x="205" y="434"/>
+  <use href="#node" x="272" y="476"/><use href="#node" x="191" y="583"/>
+  <use href="#node" x="234" y="608"/><use href="#node" x="245" y="692"/>
+  <use href="#node" x="871" y="409"/><use href="#node" x="924" y="472"/>
+  <use href="#node" x="855" y="558"/><use href="#node" x="942" y="636"/>
+  <use href="#node" x="855" y="666"/><use href="#node" x="929" y="716"/>
+</svg>
