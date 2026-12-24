@@ -1,0 +1,11 @@
+Nuwagaba Timon | Portfolio for GitHub Pages
+
+To preview locally, extract the ZIP and open index.html in a browser. Fonts, images and the PDF are included. The copy-email button appears in browsers with clipboard support. The email link always works with a configured mail app.
+
+To update the existing GitHub Pages site, copy index.html, styles.css, script.js and the complete assets folder to the current publishing folder in Ti-mo-n/Portfolio. Keep index.html at the same level as assets. No build command is needed. This notes file can stay outside the repository.
+
+The canonical link remains https://ti-mo-n.github.io/Portfolio/. If you change hosts, update the canonical link and og:url in index.html.
+
+The two download links share assets/Timon-Nuwagaba-CV.pdf. It is the original two-page CV, including phone numbers and email addresses for four referees. Everyone with access to the website can download that information. Confirm that you want to share those details before making the site public. To change the CV later, replace that PDF and keep the path unchanged.
+
+The HIVConnect case study credits the Makerere University team project. The original app screens and diagrams are preserved. The settings image retains the original privacy crop. The Inter font license is in assets/fonts.

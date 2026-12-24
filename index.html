@@ -1,362 +1,273 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Portfolio for Nuwagaba Timon, an ICT Operations and Security Officer, network administrator, and full-stack software developer in Uganda."
-    />
-    <title>Nuwagaba Timon | ICT Operations & Security</title>
-    <link
-      rel="icon"
-      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23172026'/%3E%3Ctext x='32' y='40' font-family='Arial' font-size='24' font-weight='800' text-anchor='middle' fill='white'%3ENT%3C/text%3E%3C/svg%3E"
-    />
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <header class="site-header">
-      <a class="brand" href="#top" aria-label="Nuwagaba Timon home">
-        <span>NT</span>
-        <strong>Nuwagaba Timon</strong>
-      </a>
-      <nav class="nav-links" aria-label="Primary navigation">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#060a12">
+  <meta name="description" content="Nuwagaba Timon, ICT Operations and Security Officer in Uganda. Explore my software projects, experience in enterprise ICT and research interests in digital health, security and AI.">
+  <meta property="og:title" content="Nuwagaba Timon — ICT Operations &amp; Security">
+  <meta property="og:description" content="My work in ICT operations, security and software development, including the HIVConnect mobile health project.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ti-mo-n.github.io/Portfolio/">
+  <link rel="canonical" href="https://ti-mo-n.github.io/Portfolio/">
+  <title>Nuwagaba Timon — ICT Operations &amp; Security</title>
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="preload" href="assets/fonts/Inter-700.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+  <noscript><style>.toggle{display:none}.header{position:static}.bar{height:auto;flex-wrap:wrap;padding-block:1rem}.bar nav{position:static;display:flex;flex-wrap:wrap;order:3;gap:.4rem 1rem;padding:0;background:none;box-shadow:none}.bar nav a{padding:.3rem 0}.bar nav a::after{display:none}#hivconnect:target{display:block;position:static;margin:2rem auto;max-height:none}#hivconnect [data-dismiss]{display:none}</style></noscript>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5.4-8 12-8 12S4 15.4 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 8 6a1.7 1.7 0 0 0 2 0l8-6"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 7v11a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-8L8 4H5a2 2 0 0 0-2 2v1ZM3 10h18"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .7C5.58.7.38 5.9.38 12.33c0 5.13 3.33 9.48 7.95 11.02.58.1.8-.25.8-.56v-2.16c-3.24.7-3.92-1.37-3.92-1.37-.53-1.35-1.3-1.7-1.3-1.7-1.06-.73.08-.72.08-.72 1.17.08 1.79 1.2 1.79 1.2 1.04 1.77 2.73 1.26 3.4.96.1-.75.4-1.26.74-1.55-2.58-.29-5.3-1.29-5.3-5.75 0-1.27.46-2.31 1.2-3.13-.11-.3-.52-1.48.12-3.09 0 0 .98-.31 3.2 1.2A11.1 11.1 0 0 1 12 6.3c.99 0 1.98.13 2.92.39 2.22-1.51 3.2-1.2 3.2-1.2.64 1.61.23 2.79.11 3.09.75.82 1.2 1.86 1.2 3.13 0 4.47-2.72 5.45-5.31 5.74.42.36.79 1.07.79 2.15v3.19c0 .31.21.67.8.56a11.63 11.63 0 0 0-3.71-22.65Z"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M20.66 2H3.34A1.35 1.35 0 0 0 2 3.34v17.32C2 21.4 2.6 22 3.34 22h17.32c.74 0 1.34-.6 1.34-1.34V3.34C22 2.6 21.4 2 20.66 2ZM8 19H5v-9.5h3V19ZM6.5 8.2a1.74 1.74 0 1 1 0-3.48 1.74 1.74 0 0 1 0 3.48ZM19 19h-3v-4.6c0-1.1-.02-2.54-1.55-2.54-1.55 0-1.8 1.21-1.8 2.46V19H9.7V9.5h2.84v1.3h.04c.4-.75 1.37-1.54 2.81-1.54 3.01 0 3.61 1.98 3.61 4.56V19Z"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 5c0-1.3-.7-2-2-2H5a2 2 0 0 0-2 2v9c0 1.3.7 2 2 2"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6c-3-2-6-2-10-1v14c4-1 7-1 10 1 3-2 6-2 10-1V5c-4-1-7-1-10 1v14Z"/></symbol>
+    <symbol id="i-zoom" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6m-3-3v6"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+    <symbol id="i-cap" viewBox="0 0 24 24"><path d="m1 9 11-5 11 5-11 5ZM5 11v6q7 6 14 0v-6M22 10v7"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+  </svg>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header">
+    <div class="wrap bar">
+      <a class="brand" href="#top" aria-label="Nuwagaba Timon home"><img src="assets/mark.svg" alt="" width="56" height="37"></a>
+      <nav id="navigation" aria-label="Main">
+        <a href="#top" aria-current="location">Home</a>
+        <a href="#work">Projects</a>
         <a href="#experience">Experience</a>
-        <a href="#projects">Projects</a>
-        <a href="#skills">Skills</a>
-        <a href="#credentials">Credentials</a>
+        <a href="#research">Research</a>
+        <a href="#education">Education</a>
         <a href="#contact">Contact</a>
       </nav>
-      <a class="header-action" href="assets/Timon-Nuwagaba-CV.pdf" download>
-        <i data-lucide="download"></i>
-        CV
-      </a>
-    </header>
-
-    <main id="top">
-      <section class="hero section-band">
+      <a class="btn cv" href="assets/Timon-Nuwagaba-CV.pdf" download="NUWAGABA TIMON CV.pdf"><svg aria-hidden="true"><use href="#i-download"/></svg>Download CV</a>
+      <button class="toggle" type="button" aria-controls="navigation" aria-expanded="false" aria-label="Open navigation"><span></span><span></span></button>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="name">
+      <div class="wrap hero-layout">
         <div class="hero-copy">
-          <p class="eyebrow">ICT Operations & Security Officer</p>
-          <h1>Nuwagaba Timon</h1>
-          <p class="hero-lede">
-            Secure IT operations, enterprise support, and practical software development
-            for organizations that need dependable technology environments.
-          </p>
-          <p class="hero-summary">
-            I deliver enterprise ICT support, information security, network administration,
-            Microsoft 365 administration, endpoint security, CCTV and biometric access
-            control operations, and full-stack application development with Java, Spring
-            Boot, React, React Native, Node.js, and PHP.
-          </p>
-          <div class="hero-actions">
-            <a class="button primary" href="mailto:timonnuwagaba@gmail.com">
-              <i data-lucide="send"></i>
-              Email me
-            </a>
-            <a class="button secondary" href="#projects">
-              <i data-lucide="folder-kanban"></i>
-              View work
-            </a>
-          </div>
-          <dl class="quick-facts">
-            <div>
-              <dt>Current role</dt>
-              <dd>ICT Operations & Security Officer</dd>
+          <p class="location"><svg aria-hidden="true"><use href="#i-pin"/></svg>Wakiso, Uganda</p>
+          <h1 id="name">Nuwagaba<br>Timon<span>.</span></h1>
+          <p class="role">ICT Operations &amp; Security Officer</p>
+          <p class="intro">I protect staff accounts, devices and networks at the Makerere University Walter Reed Program. I also build web and mobile apps.</p>
+          <div class="actions">
+            <a href="#work" class="btn primary"><svg aria-hidden="true"><use href="#i-folder"/></svg>View projects</a>
+            <a href="#contact" class="btn"><svg aria-hidden="true"><use href="#i-mail"/></svg>Get in touch</a>
+            <div class="socials">
+              <a href="https://github.com/Ti-mo-n" aria-label="GitHub profile" title="GitHub"><svg aria-hidden="true"><use href="#i-github"/></svg></a>
+              <a href="https://www.linkedin.com/in/nuwagaba-timon-9a614726a/" aria-label="LinkedIn profile" title="LinkedIn"><svg aria-hidden="true"><use href="#i-linkedin"/></svg></a>
             </div>
-            <div>
-              <dt>Certs</dt>
-              <dd>ISC2 CC and Cisco CCNA training</dd>
-            </div>
-            <div>
-              <dt>Location</dt>
-              <dd>Wakiso, Uganda</dd>
-            </div>
-          </dl>
-        </div>
-        <div class="hero-visual" aria-label="Security operations dashboard illustration">
-          <img src="assets/hero-tech.png" alt="" />
-          <div class="status-panel">
-            <span class="status-dot"></span>
-            <strong>Operations coverage</strong>
-            <small>Microsoft 365, ERP support, endpoints, access control, CCTV, and networks</small>
           </div>
         </div>
-      </section>
-
-      <section class="section intro">
-        <div>
-          <p class="section-kicker">Profile</p>
-          <h2>Operational reliability with security discipline and developer range.</h2>
+        <div class="visual" aria-hidden="true">
+          <div class="circuitry"></div>
+          <img class="stack" src="assets/security-stack.webp" alt="" fetchpriority="high" width="1254" height="1254">
         </div>
-        <div class="profile-copy">
-          <p>
-            I bridge hands-on ICT operations and software engineering: resolving
-            incidents, supporting enterprise applications, enforcing security controls,
-            documenting support knowledge, coordinating vendors, and building maintainable
-            web and mobile applications.
-          </p>
-          <div class="impact-grid" aria-label="Professional impact highlights">
-            <article>
-              <strong>100+</strong>
-              <span>staff supported across hardware, software, and connectivity</span>
-            </article>
-            <article>
-              <strong>90%+</strong>
-              <span>customer satisfaction maintained in service support</span>
-            </article>
-            <article>
-              <strong>40%</strong>
-              <span>fewer repeat support calls through documentation and training</span>
-            </article>
+      </div>
+    </section>
+
+    <section id="work" class="wrap section work" aria-labelledby="work-title">
+      <div class="section-title">
+        <h2 id="work-title">Selected projects<span>.</span></h2>
+        <div class="rule"></div>
+        <a class="github-link" aria-label="GitHub profile" href="https://github.com/Ti-mo-n"><svg aria-hidden="true"><use href="#i-github"/></svg>GitHub profile</a>
+      </div>
+      <article class="feature">
+        <div class="feature-copy">
+          <p class="label">Featured project</p>
+          <h3>HIVConnect</h3>
+          <p>Our team at Makerere University built a mobile app to help people living with HIV in Kampala manage reminders, find health information and stay in touch with care providers.</p>
+          <ul class="tags" aria-label="Technologies"><li>React Native</li><li>Expo</li><li>Firebase</li></ul>
+          <a class="btn" href="#hivconnect" id="open-study"><svg aria-hidden="true"><use href="#i-book"/></svg>View case study</a>
+        </div>
+        <a class="stage" href="#hivconnect" aria-label="Explore HIVConnect project screens">
+          <div class="halo"></div>
+          <div class="devices" aria-hidden="true">
+            <div class="phone welcome"><img src="assets/hivconnect/onboarding.jpg" width="591" height="1280" alt=""></div>
+            <div class="phone setup"><img src="assets/hivconnect/profile-setup.jpg" width="591" height="1280" alt=""></div>
+          </div>
+        </a>
+      </article>
+      <div class="projects">
+        <article>
+          <svg viewBox="0 0 32 32" class="project-icon" aria-hidden="true"><path d="M3 28h26M6 28V6a2 2 0 0 1 2-2h11a2 2 0 0 1 2 2v22M21 12h4a2 2 0 0 1 2 2v14M11 10h1m3 0h1m-5 5h1m3 0h1m-5 5h1m3 0h1M12 28v-3h3v3"/></svg>
+          <h3>Hostel Booking App</h3>
+          <p>Students can create an account, check room availability in real time and manage their bookings.</p>
+          <ul class="tags" aria-label="Technologies"><li>MongoDB</li><li>Express</li><li>React</li><li>Node.js</li></ul>
+        </article>
+        <article>
+          <svg viewBox="0 0 32 32" class="project-icon" aria-hidden="true"><rect x="3" y="8" width="26" height="20" rx="4"/><path d="M11 8V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v3m-5 5v10m-5-5h10"/></svg>
+          <h3>Pharmacy Inventory System</h3>
+          <p>Pharmacy staff can track stock, manage orders and run reports. Each user’s role determines what they can access.</p>
+          <ul class="tags" aria-label="Technologies"><li>PHP</li><li>MySQL</li></ul>
+        </article>
+        <article>
+          <svg viewBox="0 0 32 32" class="project-icon" aria-hidden="true"><rect x="3" y="5" width="26" height="22" rx="3"/><path d="M3 11h26M8 8h.1m3 0h.1M12 16l-3 3 3 3m8-6 3 3-3 3m-3-7-2 8"/></svg>
+          <h3>Developer Blog Platform</h3>
+          <p>I built a Dev.to-inspired publishing platform where authors can write posts, upload images and manage their profiles.</p>
+          <ul class="tags" aria-label="Technologies"><li>Spring Boot</li><li>React</li><li>Firebase Storage</li></ul>
+        </article>
+      </div>
+    </section>
+    <section id="experience" class="wrap section" aria-labelledby="experience-title">
+      <div class="section-title"><h2 id="experience-title">Experience<span>.</span></h2><div class="rule"></div></div>
+      <div class="positions">
+        <details open>
+          <summary><span class="date">Nov 2025 – Present</span><span class="position">ICT Operations &amp; Security Officer<span>Makerere University Walter Reed Program</span></span><svg aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <div class="position-body">
+            <p>I manage Microsoft 365, Exchange Online and Entra ID access for staff. I also maintain endpoint security, investigate incidents and help prepare the organisation for security audits.</p>
+            <p>My work extends to CCTV and biometric access systems, ERP support and coordinating upgrades with vendors.</p>
+          </div>
+        </details>
+        <details>
+          <summary><span class="date">Nov 2024 – Nov 2025</span><span class="position">ICT Service Analyst<span>Makerere University Walter Reed Program</span></span><svg aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <div class="position-body">
+            <p>I supported over 100 staff with hardware, software and network issues. My guides and training materials cut repeat support calls by 40%, and changes to device setup reduced onboarding time by 25%.</p>
+          </div>
+        </details>
+        <details>
+          <summary><span class="date">Sep – Nov 2024</span><span class="position">Software Developer Intern<span>Service Cops</span></span><svg aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <div class="position-body"><p>I worked with the Java team on enterprise applications using Spring Boot and PostgreSQL. I designed REST APIs for event planning and tested endpoints with Postman.</p></div>
+        </details>
+        <details>
+          <summary><span class="date">Jun – Jul 2024</span><span class="position">ICT Intern<span>Makerere University Walter Reed Program</span></span><svg aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <div class="position-body"><p>I configured laptops and desktops, connected them to secure networks and standardised operating system and application installations for staff.</p></div>
+        </details>
+        <details>
+          <summary><span class="date">Jun – Aug 2023</span><span class="position">ICT Intern<span>Ministry of ICT and National Guidance</span></span><svg aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <div class="position-body"><p>I helped configure and troubleshoot networks, installed hardware and kept network diagrams and documentation up to date.</p></div>
+        </details>
+      </div>
+      <div class="skills">
+        <h3>Technical skills</h3>
+        <div>
+          <p><strong>Infrastructure</strong>Microsoft 365, Entra ID, Windows, macOS, Ubuntu Linux, VLANs, routing and switching</p>
+          <p><strong>Security</strong>Endpoint protection, identity and access management, incident response, security audits</p>
+          <p><strong>Development</strong>Java, JavaScript, Python, PHP, Spring Boot, React, React Native, Node.js, SQL and NoSQL</p>
+        </div>
+      </div>
+    </section>
+    <section id="research" class="research" aria-labelledby="research-title">
+      <div class="wrap research-grid">
+        <div>
+          <h2 id="research-title">Research interests<span>.</span></h2>
+          <p>My work in ICT support and our HIVConnect project led me to questions I’d like to explore through postgraduate study and collaborative research.</p>
+          <a href="#contact" class="btn"><svg aria-hidden="true"><use href="#i-mail"/></svg>Discuss research</a>
+        </div>
+        <div class="questions">
+          <article>
+            <h3>Trustworthy AI</h3>
+            <p>How can staff understand and check an AI recommendation before they act on it?</p>
+          </article>
+          <article>
+            <h3>Cybersecurity and resilience</h3>
+            <p>How can organisations protect sensitive information while keeping essential services running during an incident?</p>
+          </article>
+          <article>
+            <h3>Digital health</h3>
+            <p>How can health apps support people who share devices or have limited connectivity while protecting their privacy?</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="education" class="wrap section" aria-labelledby="education-title">
+      <div class="section-title"><h2 id="education-title">Education &amp; credentials<span>.</span></h2><div class="rule"></div></div>
+      <div class="education-grid">
+        <article class="degree">
+          <svg class="project-icon" aria-hidden="true"><use href="#i-cap"/></svg>
+          <p class="date">2021 – 2024</p>
+          <h3>Makerere University</h3>
+          <p>Bachelor of Information Systems and Technology</p>
+          <a href="#hivconnect">HIVConnect capstone project</a>
+        </article>
+        <div class="courses">
+          <article><div><h3>Certified Information Systems Auditor (CISA)</h3><p>ISACA</p></div><span class="date">In progress</span></article>
+          <article><div><h3>Certified in Cybersecurity (CC)</h3><p>ISC2</p></div><span class="date">2026</span></article>
+          <article><div><h3>AI Literacy &amp; Project Management Fundamentals</h3><p>IBM SkillsBuild</p></div><span class="date">2026</span></article>
+          <article><div><h3>CCNA coursework</h3><p>Cisco Networking Academy</p><ul><li>Introduction to Networks</li><li>Switching, Routing and Wireless Essentials</li><li>Enterprise Networking, Security and Automation</li></ul></div><span class="date">2025</span></article>
+          <article><div><h3>Biomedical Research Administrators, Group 1</h3><p>CITI Program</p></div><span class="date">2025 – 2028</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact" aria-labelledby="contact-title">
+      <div class="wrap contact-grid">
+        <div>
+          <h2 id="contact-title">Let’s connect<span>.</span></h2>
+          <p>Have a project, research opportunity or question about my work? Send me an email.</p>
+          <div class="email-row">
+            <a href="mailto:timonnuwagaba@gmail.com" id="email">timonnuwagaba@gmail.com</a>
+            <button id="copy" type="button" hidden aria-label="Copy email address" title="Copy email address"><svg aria-hidden="true"><use href="#i-copy"/></svg></button>
+            <span role="status" id="copy-status"></span>
           </div>
         </div>
-      </section>
-
-      <section class="section" id="experience">
-        <div class="section-heading">
-          <p class="section-kicker">Experience</p>
-          <h2>Recent roles</h2>
+        <div class="contact-links">
+          <a href="https://github.com/Ti-mo-n"><svg aria-hidden="true"><use href="#i-github"/></svg>GitHub</a>
+          <a href="https://www.linkedin.com/in/nuwagaba-timon-9a614726a/"><svg aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn</a>
+          <a href="assets/Timon-Nuwagaba-CV.pdf" download="NUWAGABA TIMON CV.pdf"><svg aria-hidden="true"><use href="#i-download"/></svg>Download CV <small>PDF</small></a>
         </div>
-        <div class="timeline">
-          <article class="timeline-item">
-            <div class="timeline-date">Nov 2025 - Present</div>
-            <div>
-              <h3>ICT Operations & Security Officer</h3>
-              <p class="muted">Makerere University Walter Reed Program, Kampala</p>
-              <ul>
-                <li>Administer Microsoft Exchange Online and Microsoft 365 services, including mailbox management, distribution lists, mail flow rules, licensing, Teams, SharePoint, OneDrive, Entra ID, and security groups.</li>
-                <li>Provide first- and second-line support for enterprise applications and ERP systems, covering access management, workflow troubleshooting, reports, documentation, user training, and vendor coordination.</li>
-                <li>Maintain endpoint security and device administration through antivirus, anti-malware, EDR, MDM, patch deployment, compliance checks, remote management, and asset inventory.</li>
-                <li>Monitor and troubleshoot CCTV surveillance systems and biometric access control systems, including cameras, NVR/DVR infrastructure, storage, remote access, enrollment, permissions, logs, and device maintenance.</li>
-                <li>Respond to and document information security incidents, vulnerability checks, policy enforcement, password standards, data protection practices, and access control records for audit readiness.</li>
-                <li>Manage vendor relationships and SLAs for ERP, Microsoft 365, email, endpoint security, CCTV, and biometric systems while tracking updates, licenses, maintenance agreements, and renewals.</li>
-              </ul>
-            </div>
-          </article>
-          <article class="timeline-item">
-            <div class="timeline-date">Nov 2024 - Nov 2025</div>
-            <div>
-              <h3>ICT Service Analyst</h3>
-              <p class="muted">Makerere University Walter Reed Program, Kampala</p>
-              <ul>
-                <li>Provided first-level support to over 100 staff across hardware, software, and network connectivity issues while maintaining customer satisfaction above 90%.</li>
-                <li>Managed incident and service request queues in a ticketing system, meeting SLA targets and identifying trends that improved response efficiency by 15%.</li>
-                <li>Deployed and configured software, hardware, and network devices, reducing new-user setup time by 25%.</li>
-                <li>Produced user documentation, FAQs, and training materials that reduced repeat support calls for common issues by 40%.</li>
-                <li>Enforced IT security compliance, software licensing, and organizational security policies with zero compliance violations.</li>
-              </ul>
-            </div>
-          </article>
-          <article class="timeline-item">
-            <div class="timeline-date">Sep 2024 - Nov 2024</div>
-            <div>
-              <h3>Software Developer Intern</h3>
-              <p class="muted">Service Cops, Kampala</p>
-              <ul>
-                <li>Built and maintained enterprise application features with Java, Spring Boot, PostgreSQL, clean architecture, and MVC principles.</li>
-                <li>Applied dependency injection, REST API design, JWT authentication, endpoint testing in Postman, and database inspection.</li>
-                <li>Contributed to Agile ceremonies, sprint planning, daily stand-ups, code reviews, and bug tracking.</li>
-              </ul>
-            </div>
-          </article>
-          <article class="timeline-item">
-            <div class="timeline-date">Jun 2024 - Jul 2024</div>
-            <div>
-              <h3>ICT Intern</h3>
-              <p class="muted">Makerere University Walter Reed Program, Kampala</p>
-              <p>
-                Deployed laptops and desktops, standardized operating system and software
-                installations, integrated devices into secure organizational networks, and
-                documented asset configurations for inventory tracking.
-              </p>
-            </div>
-          </article>
-          <article class="timeline-item">
-            <div class="timeline-date">Jun 2023 - Aug 2023</div>
-            <div>
-              <h3>ICT Intern</h3>
-              <p class="muted">Ministry of ICT and National Guidance, Kampala</p>
-              <p>
-                Assisted with network configuration, monitoring, troubleshooting, hardware
-                setup, network documentation, and backup and recovery activities for critical
-                government data.
-              </p>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section class="section" id="projects">
-        <div class="section-heading">
-          <p class="section-kicker">Projects</p>
-          <h2>Selected work</h2>
-        </div>
-        <div class="project-grid">
-          <article class="project-card">
-            <i data-lucide="heart-pulse"></i>
-            <h3>HIVConnect</h3>
-            <p>
-              Cross-platform mobile health support app for HIV communities with medication
-              reminders, health news, secure messaging, forums, and resource directories.
-            </p>
-            <span>React Native</span>
-          </article>
-          <article class="project-card">
-            <i data-lucide="building-2"></i>
-            <h3>Hostel Booking Application</h3>
-            <p>
-              Full-stack hostel booking platform with booking management, user
-              authentication, real-time availability updates, and scalable MVC structure.
-            </p>
-            <span>MongoDB + Express + React + Node</span>
-          </article>
-          <article class="project-card">
-            <i data-lucide="package-check"></i>
-            <h3>Pharmacy Inventory System</h3>
-            <p>
-              Inventory management system with stock tracking, order management, detailed
-              reporting, and role-based access control for stronger data security.
-            </p>
-            <span>PHP + MySQL</span>
-          </article>
-          <article class="project-card">
-            <i data-lucide="newspaper"></i>
-            <h3>Dev.to Clone</h3>
-            <p>
-              Blog platform with a Spring Boot backend, Firebase Storage image uploads, and
-              a React frontend for posts and author profiles.
-            </p>
-            <span>Spring Boot + React + Firebase</span>
-          </article>
-        </div>
-      </section>
-
-      <section class="section split" id="skills">
-        <div>
-          <p class="section-kicker">Skills</p>
-          <h2>Technical toolkit</h2>
-          <p>
-            A practical mix of IT operations, security, networking, and application
-            development skills for teams that need secure, well-supported systems.
-          </p>
-        </div>
-        <div class="skill-groups">
-          <article>
-            <h3>Operating Systems</h3>
-            <p>macOS, Windows 10/11, Ubuntu Linux</p>
-          </article>
-          <article>
-            <h3>Programming Languages</h3>
-            <p>JavaScript, PHP, Java, Python</p>
-          </article>
-          <article>
-            <h3>Frameworks & Libraries</h3>
-            <p>Spring Boot, React, React Native, Node.js, Express.js</p>
-          </article>
-          <article>
-            <h3>Databases</h3>
-            <p>MySQL, PostgreSQL, MongoDB, Firebase, Oracle, MS Access</p>
-          </article>
-          <article>
-            <h3>Networking</h3>
-            <p>CCNA-level routing and switching, VLANs, wireless, enterprise security, automation</p>
-          </article>
-          <article>
-            <h3>Security & Compliance</h3>
-            <p>Endpoint security, biometric access control, RBAC, network security, CCTV operations, incident management, business continuity, disaster recovery, and ICT policy enforcement</p>
-          </article>
-          <article>
-            <h3>AI & Project Management</h3>
-            <p>AI literacy fundamentals, project planning and execution, team coordination, and delivery methodology</p>
-          </article>
-          <article>
-            <h3>Tools & Methodologies</h3>
-            <p>Postman, Git, Firebase Storage, service desk systems, ticketing systems, Agile/Scrum, SDLC, MVC, REST APIs, and clean architecture</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="section credentials" id="credentials">
-        <div class="section-heading">
-          <p class="section-kicker">Education & Certifications</p>
-          <h2>Credentials</h2>
-        </div>
-        <div class="credential-list">
-          <article>
-            <strong>Bachelor of Information Systems and Technology</strong>
-            <span>Makerere University, 2021 - 2024</span>
-          </article>
-          <article>
-            <strong>ISC2 Certified in Cybersecurity (CC)</strong>
-            <span>ISC2, Jun 2026</span>
-          </article>
-          <article>
-            <strong>CCNA: Enterprise Networking, Security and Automation</strong>
-            <span>Cisco Networking Academy, Sep 2025</span>
-          </article>
-          <article>
-            <strong>CCNA: Switching, Routing and Wireless Essentials</strong>
-            <span>Cisco Networking Academy, Jul 2025</span>
-          </article>
-          <article>
-            <strong>CCNA: Introduction to Networks</strong>
-            <span>Cisco Networking Academy, Apr 2025</span>
-          </article>
-          <article>
-            <strong>Group 1 Biomedical Research Administrators</strong>
-            <span>CITI Program, Jan 2025 - Jan 2028</span>
-          </article>
-          <article>
-            <strong>AI Literacy</strong>
-            <span>IBM SkillsBuild, 2026</span>
-          </article>
-          <article>
-            <strong>Project Management Fundamentals</strong>
-            <span>IBM SkillsBuild, 2026</span>
-          </article>
-          <article>
-            <strong>Uganda Advanced Certificate of Education</strong>
-            <span>St. Mary's College Kisubi, 2019 - 2020</span>
-          </article>
-          <article>
-            <strong>Uganda Certificate of Education</strong>
-            <span>St. Mary's College Kisubi, 2015 - 2018</span>
-          </article>
-        </div>
-      </section>
-
-      <section class="contact section-band" id="contact">
-        <div>
-          <p class="section-kicker">Contact</p>
-          <h2>Let's build dependable systems.</h2>
-          <p>
-            Available for ICT operations, security support, network administration,
-            application support, and full-stack software development opportunities.
-          </p>
-        </div>
-        <div class="contact-actions">
-          <a class="button primary" href="mailto:timonnuwagaba@gmail.com">
-            <i data-lucide="mail"></i>
-            timonnuwagaba@gmail.com
-          </a>
-          <a class="button secondary" href="tel:+256703496878">
-            <i data-lucide="phone"></i>
-            +256 703 496 878
-          </a>
-          <a class="button secondary" href="tel:+256762479125">
-            <i data-lucide="phone-call"></i>
-            +256 762 479 125
-          </a>
-        </div>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <span>&copy; 2026 Nuwagaba Timon</span>
-      <a href="assets/Timon-Nuwagaba-CV.pdf" download>Download CV</a>
-    </footer>
-
-    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
-    <script src="script.js"></script>
-  </body>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer"><span>© 2026 Nuwagaba Timon</span><a href="#top">Back to top</a></footer>
+  <dialog id="hivconnect" aria-labelledby="study-title">
+    <div class="dialog-head">
+      <p>Makerere University · 2024</p>
+      <button type="button" data-dismiss aria-label="Close case study" autofocus><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+    </div>
+    <div class="study">
+      <h2 id="study-title">HIVConnect<span>.</span></h2>
+      <p>Our final-year team designed a mobile support app for people living with HIV in Kampala. We wanted to learn what would make it easier to find reliable information and keep up with care while protecting privacy.</p>
+      <h3>Inside the app</h3>
+      <p>These screens from our project report show how a user gets started, sets up a profile and manages reminders.</p>
+      <div class="screens">
+        <figure>
+          <a href="assets/hivconnect/onboarding.jpg" class="zoom"><img src="assets/hivconnect/onboarding.jpg" width="591" height="1280" alt="HIVConnect welcome screen with the Get Started button"><svg aria-hidden="true"><use href="#i-zoom"/></svg></a>
+          <figcaption>Welcome</figcaption>
+        </figure>
+        <figure>
+          <a href="assets/hivconnect/profile-setup.jpg" class="zoom"><img src="assets/hivconnect/profile-setup.jpg" width="591" height="1280" alt="Profile setup with patient and doctor roles"><svg aria-hidden="true"><use href="#i-zoom"/></svg></a>
+          <figcaption>Profile setup</figcaption>
+        </figure>
+        <figure>
+          <a href="assets/hivconnect/settings-detail.jpg" class="zoom"><img src="assets/hivconnect/settings-detail.jpg" width="591" height="1015" alt="Settings for privacy, notifications, medication and appointment reminders"><svg aria-hidden="true"><use href="#i-zoom"/></svg></a>
+          <figcaption>Settings</figcaption>
+        </figure>
+      </div>
+      <h3>What we learned</h3>
+      <p>We selected 20 patients and five health professionals through convenience sampling. Each group had its own questionnaire with both structured and open-ended questions.</p>
+      <p>Responses highlighted stigma, concerns about privacy and uneven access to technology. Health professionals suggested medication reminders, a way to contact providers and access to educational resources.</p>
+      <h3>From research to design</h3>
+      <p>We used React Native and Expo to build a cross-platform app in short iterations. Firebase Authentication handled sign-in and Firestore stored application data. The diagrams show where reminders, chat and health information fit into the patient and health worker experience.</p>
+      <div class="diagrams">
+        <figure>
+          <a href="assets/hivconnect/system-flow.png" class="zoom"><img src="assets/hivconnect/system-flow.png" width="869" height="854" alt="HIVConnect system flow from registration to information, chat and reminders"><svg aria-hidden="true"><use href="#i-zoom"/></svg></a>
+          <figcaption>System flow</figcaption>
+        </figure>
+        <figure>
+          <a href="assets/hivconnect/use-case.png" class="zoom"><img src="assets/hivconnect/use-case.png" width="585" height="637" alt="Use cases for patients and health workers"><svg aria-hidden="true"><use href="#i-zoom"/></svg></a>
+          <figcaption>Use cases</figcaption>
+        </figure>
+      </div>
+      <h3>Limits of the study</h3>
+      <p>Response counts varied by question. The small sample helped guide our design, but it cannot establish clinical effectiveness or represent everyone living with HIV in Kampala.</p>
+      <p class="source">Group X final-year report, chapters 3 and 4. Diagrams from figures 8 and 10. App screens from figures 18, 20 and 26. The settings view omits account information.</p>
+      <button class="btn" type="button" data-dismiss>Close case study</button>
+    </div>
+  </dialog>
+  <dialog id="gallery" aria-labelledby="gallery-caption">
+    <div class="dialog-head">
+      <p id="gallery-caption"></p>
+      <button type="button" data-dismiss aria-label="Close image" autofocus><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+    </div>
+    <div class="image-wrap"><img id="enlarged" alt=""></div>
+  </dialog>
+</body>
 </html>
